@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Ayur Niriksha Custom Styles */
+:root {
+  --primary-color: #1976d2;
+}
